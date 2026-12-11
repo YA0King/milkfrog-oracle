@@ -1,0 +1,11 @@
+node_modules/
+dist/
+target/
+!programs/milkfrog-oracle/target/idl/
+programs/milkfrog-oracle/target/idl/*
+!programs/milkfrog-oracle/target/idl/milkfrog_oracle.json
+*.log
+.env
+*-keypair.json
+trader-keypair.json
+.DS_Store

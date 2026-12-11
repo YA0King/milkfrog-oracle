@@ -1,0 +1,22 @@
+{
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.31.1",
+    "@solana/web3.js": "^1.99.0"
+  },
+  "description": "MilkFrog Oracle — prediction-market AI agent on Solana devnet. Rule-based signal engine v1 + CoinGecko data layer.",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.19.0",
+    "typescript": "^5.9.3"
+  },
+  "name": "milkfrog-oracle-agent",
+  "private": true,
+  "scripts": {
+    "loop": "tsx src/index.ts --loop",
+    "signals": "tsx src/index.ts --once",
+    "start": "tsx src/index.ts",
+    "onchain-demo": "tsx src/index.ts --onchain-demo"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}

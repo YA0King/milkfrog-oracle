@@ -1,0 +1,341 @@
+[
+  {
+    "coin": "solana",
+    "symbol": "SOL",
+    "price": 72.73,
+    "change24h": -1.08798,
+    "direction": "NEUTRAL",
+    "confidence": 60,
+    "reasons": [
+      "24h -1.09%，无明确方向",
+      "在 CoinGecko trending 榜上，关注度高"
+    ],
+    "strike": 74.2,
+    "question": "SOL 收盘价会高于 $74.2 吗？",
+    "volatility": "low",
+    "trending": true,
+    "at": "2026-12-02T04:52:15.409Z"
+  },
+  {
+    "coin": "bitcoin",
+    "symbol": "BTC",
+    "price": 60127,
+    "change24h": -0.47031,
+    "direction": "NEUTRAL",
+    "confidence": 50,
+    "reasons": [
+      "24h -0.47%，无明确方向"
+    ],
+    "strike": 61330,
+    "question": "BTC 收盘价会高于 $61330 吗？",
+    "volatility": "low",
+    "trending": false,
+    "at": "2026-12-02T04:52:15.409Z"
+  },
+  {
+    "coin": "ethereum",
+    "symbol": "ETH",
+    "price": 1673.82,
+    "change24h": -1.42406,
+    "direction": "NEUTRAL",
+    "confidence": 50,
+    "reasons": [
+      "24h -1.42%，无明确方向"
+    ],
+    "strike": 1707,
+    "question": "ETH 收盘价会高于 $1707 吗？",
+    "volatility": "low",
+    "trending": false,
+    "at": "2026-12-02T04:52:15.409Z"
+  },
+  {
+    "coin": "solana",
+    "symbol": "SOLANA",
+    "price": 72.68,
+    "change24h": -1.1128677368099082,
+    "direction": "NEUTRAL",
+    "confidence": 60,
+    "reasons": [
+      "24h -1.11%，无明确方向",
+      "在 CoinGecko trending 榜上，关注度高"
+    ],
+    "strike": 74.1,
+    "question": "SOLANA 收盘价会高于 $74.1 吗？",
+    "volatility": "low",
+    "trending": true,
+    "at": "2026-12-02T04:52:28.704Z"
+  },
+  {
+    "coin": "chainlink",
+    "symbol": "CHAINLINK",
+    "price": 8.97,
+    "change24h": -4.143611940196187,
+    "direction": "SHORT",
+    "confidence": 57,
+    "reasons": [
+      "24h -4.14%，动量向下"
+    ],
+    "strike": 9.15,
+    "question": "CHAINLINK 收盘价会低于 $9.15 吗？",
+    "volatility": "medium",
+    "trending": false,
+    "at": "2026-12-02T04:52:28.709Z"
+  },
+  {
+    "coin": "bitcoin",
+    "symbol": "BITCOIN",
+    "price": 60121,
+    "change24h": -0.5162070930798849,
+    "direction": "NEUTRAL",
+    "confidence": 50,
+    "reasons": [
+      "24h -0.52%，无明确方向"
+    ],
+    "strike": 61323,
+    "question": "BITCOIN 收盘价会高于 $61323 吗？",
+    "volatility": "low",
+    "trending": false,
+    "at": "2026-12-02T04:52:28.704Z"
+  },
+  {
+    "coin": "ethereum",
+    "symbol": "ETHEREUM",
+    "price": 1673.1,
+    "change24h": -1.4682311644214918,
+    "direction": "NEUTRAL",
+    "confidence": 50,
+    "reasons": [
+      "24h -1.47%，无明确方向"
+    ],
+    "strike": 1707,
+    "question": "ETHEREUM 收盘价会高于 $1707 吗？",
+    "volatility": "low",
+    "trending": false,
+    "at": "2026-12-02T04:52:28.704Z"
+  },
+  {
+    "coin": "dogecoin",
+    "symbol": "DOGECOIN",
+    "price": 0.059204,
+    "change24h": -1.3158541339304548,
+    "direction": "NEUTRAL",
+    "confidence": 50,
+    "reasons": [
+      "24h -1.32%，无明确方向"
+    ],
+    "strike": 0.06,
+    "question": "DOGECOIN 收盘价会高于 $0.06 吗？",
+    "volatility": "low",
+    "trending": false,
+    "at": "2026-12-02T04:52:28.704Z"
+  },
+  {
+    "coin": "jupiter",
+    "symbol": "JUPITER",
+    "price": 0.00016965,
+    "change24h": -1.2702502369797861,
+    "direction": "NEUTRAL",
+    "confidence": 50,
+    "reasons": [
+      "24h -1.27%，无明确方向"
+    ],
+    "strike": 0,
+    "question": "JUPITER 收盘价会高于 $0 吗？",
+    "volatility": "low",
+    "trending": false,
+    "at": "2026-12-02T04:52:28.709Z"
+  },
+  {
+    "coin": "raydium",
+    "symbol": "RAYDIUM",
+    "price": 1.35,
+    "change24h": 0.3625198400634429,
+    "direction": "NEUTRAL",
+    "confidence": 50,
+    "reasons": [
+      "24h 0.36%，无明确方向"
+    ],
+    "strike": 1.38,
+    "question": "RAYDIUM 收盘价会高于 $1.38 吗？",
+    "volatility": "low",
+    "trending": false,
+    "at": "2026-12-02T04:52:28.709Z"
+  },
+  {
+    "coin": "bonk",
+    "symbol": "BONK",
+    "price": 0.00000215,
+    "change24h": -2.881431901167911,
+    "direction": "NEUTRAL",
+    "confidence": 50,
+    "reasons": [
+      "24h -2.88%，无明确方向"
+    ],
+    "strike": 0,
+    "question": "BONK 收盘价会高于 $0 吗？",
+    "volatility": "low",
+    "trending": false,
+    "at": "2026-12-02T04:52:28.709Z"
+  },
+  {
+    "coin": "pyth-network",
+    "symbol": "PYTH-NETWORK",
+    "price": 0.0495001,
+    "change24h": 2.3457224323255863,
+    "direction": "NEUTRAL",
+    "confidence": 50,
+    "reasons": [
+      "24h 2.35%，无明确方向"
+    ],
+    "strike": 0.05,
+    "question": "PYTH-NETWORK 收盘价会高于 $0.05 吗？",
+    "volatility": "low",
+    "trending": false,
+    "at": "2026-12-02T04:52:28.709Z"
+  },
+  {
+    "coin": "solana",
+    "symbol": "SOL",
+    "price": 72.68,
+    "change24h": -1.1128677368099082,
+    "direction": "NEUTRAL",
+    "confidence": 60,
+    "reasons": [
+      "24h -1.11%，无明确方向",
+      "在 CoinGecko trending 榜上，关注度高"
+    ],
+    "strike": 74.1,
+    "question": "SOL 收盘价会高于 $74.1 吗？",
+    "volatility": "low",
+    "trending": true,
+    "at": "2026-12-02T04:52:45.617Z"
+  },
+  {
+    "coin": "chainlink",
+    "symbol": "LINK",
+    "price": 8.97,
+    "change24h": -4.143611940196187,
+    "direction": "SHORT",
+    "confidence": 57,
+    "reasons": [
+      "24h -4.14%，动量向下"
+    ],
+    "strike": 9.15,
+    "question": "LINK 收盘价会低于 $9.15 吗？",
+    "volatility": "medium",
+    "trending": false,
+    "at": "2026-12-02T04:52:45.617Z"
+  },
+  {
+    "coin": "bitcoin",
+    "symbol": "BTC",
+    "price": 60121,
+    "change24h": -0.5162070930798849,
+    "direction": "NEUTRAL",
+    "confidence": 50,
+    "reasons": [
+      "24h -0.52%，无明确方向"
+    ],
+    "strike": 61300,
+    "question": "BTC 收盘价会高于 $61300 吗？",
+    "volatility": "low",
+    "trending": false,
+    "at": "2026-12-02T04:52:45.617Z"
+  },
+  {
+    "coin": "ethereum",
+    "symbol": "ETH",
+    "price": 1673.1,
+    "change24h": -1.4682311644214918,
+    "direction": "NEUTRAL",
+    "confidence": 50,
+    "reasons": [
+      "24h -1.47%，无明确方向"
+    ],
+    "strike": 1710,
+    "question": "ETH 收盘价会高于 $1710 吗？",
+    "volatility": "low",
+    "trending": false,
+    "at": "2026-12-02T04:52:45.617Z"
+  },
+  {
+    "coin": "dogecoin",
+    "symbol": "DOGE",
+    "price": 0.059204,
+    "change24h": -1.3158541339304548,
+    "direction": "NEUTRAL",
+    "confidence": 50,
+    "reasons": [
+      "24h -1.32%，无明确方向"
+    ],
+    "strike": 0.0604,
+    "question": "DOGE 收盘价会高于 $0.0604 吗？",
+    "volatility": "low",
+    "trending": false,
+    "at": "2026-12-02T04:52:45.617Z"
+  },
+  {
+    "coin": "jupiter",
+    "symbol": "JUP",
+    "price": 0.00016965,
+    "change24h": -1.2702502369797861,
+    "direction": "NEUTRAL",
+    "confidence": 50,
+    "reasons": [
+      "24h -1.27%，无明确方向"
+    ],
+    "strike": 0.000173,
+    "question": "JUP 收盘价会高于 $0.000173 吗？",
+    "volatility": "low",
+    "trending": false,
+    "at": "2026-12-02T04:52:45.617Z"
+  },
+  {
+    "coin": "raydium",
+    "symbol": "RAY",
+    "price": 1.35,
+    "change24h": 0.3625198400634429,
+    "direction": "NEUTRAL",
+    "confidence": 50,
+    "reasons": [
+      "24h 0.36%，无明确方向"
+    ],
+    "strike": 1.38,
+    "question": "RAY 收盘价会高于 $1.38 吗？",
+    "volatility": "low",
+    "trending": false,
+    "at": "2026-12-02T04:52:45.617Z"
+  },
+  {
+    "coin": "bonk",
+    "symbol": "BONK",
+    "price": 0.00000215,
+    "change24h": -2.881431901167911,
+    "direction": "NEUTRAL",
+    "confidence": 50,
+    "reasons": [
+      "24h -2.88%，无明确方向"
+    ],
+    "strike": 0.00000219,
+    "question": "BONK 收盘价会高于 $0.00000219 吗？",
+    "volatility": "low",
+    "trending": false,
+    "at": "2026-12-02T04:52:45.617Z"
+  },
+  {
+    "coin": "pyth-network",
+    "symbol": "PYTH",
+    "price": 0.0495001,
+    "change24h": 2.3457224323255863,
+    "direction": "NEUTRAL",
+    "confidence": 50,
+    "reasons": [
+      "24h 2.35%，无明确方向"
+    ],
+    "strike": 0.0505,
+    "question": "PYTH 收盘价会高于 $0.0505 吗？",
+    "volatility": "low",
+    "trending": false,
+    "at": "2026-12-02T04:52:45.617Z"
+  }
+]

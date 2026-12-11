@@ -1,0 +1,19 @@
+[package]
+name = "milkfrog-oracle"
+version = "0.1.0"
+description = "MilkFrog Oracle — binary YES/NO prediction market (devnet)"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "milkfrog_oracle"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+default = []
+
+[dependencies]
+anchor-lang = { version = "0.31.1", features = ["init-if-needed"] }
