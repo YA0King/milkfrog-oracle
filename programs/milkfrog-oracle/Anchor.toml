@@ -6,10 +6,10 @@ seeds = false
 skip-lint = false
 
 [programs.localnet]
-milkfrog_oracle = "BrYGJUHXj6rtaGsM6YBr3P62U2dvjGTDVyNPt54J7Ar9"
+milkfrog_oracle = "9prY6xSYLYmkyRYEE1vTyxy6RXy7Jf6BX6eZyk48QYfP"
 
 [programs.devnet]
-milkfrog_oracle = "BrYGJUHXj6rtaGsM6YBr3P62U2dvjGTDVyNPt54J7Ar9"
+milkfrog_oracle = "9prY6xSYLYmkyRYEE1vTyxy6RXy7Jf6BX6eZyk48QYfP"
 
 [provider]
 cluster = "devnet"

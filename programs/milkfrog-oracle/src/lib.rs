@@ -14,7 +14,7 @@
 
 use anchor_lang::prelude::*;
 
-declare_id!("BrYGJUHXj6rtaGsM6YBr3P62U2dvjGTDVyNPt54J7Ar9");
+declare_id!("9prY6xSYLYmkyRYEE1vTyxy6RXy7Jf6BX6eZyk48QYfP");
 
 pub const MAX_QUESTION_LEN: usize = 128;
 
